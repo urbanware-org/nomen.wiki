@@ -13,7 +13,7 @@ Please use this project with care to avoid **data damage** or **loss**!
 
 It is **strongly recommended** to **simulate** every rename process first to check which files would have been renamed. As a matter of fact, there is **no** function to undo the changes done by this tool, so you should be aware of what you are doing. If not, do **not** use this tool.
 
-Furthermore, **improper use** (e. g. modifying files inside system directories) will **corrupt your system**!
+Furthermore, **improper use** (e.g. modifying files inside system directories) will **corrupt your system**!
 
 [Top](#)
 
@@ -45,7 +45,7 @@ The **file name modifier** is a basic component that adds, removes or replaces a
 
 The **file renamer** renames the base name of files based on the name of the directory where the files are stored in and adds a unique numeric ID.
 
-This component comes with different rename modes (e. g. to keep the files in chronological order) and also allows to exclude files and directories using an exclude pattern which supports wildcards as well as [regular expression syntax](https://docs.python.org/2.7/library/re.html?highlight=regex#regular-expression-syntax).
+This component comes with different rename modes (e.g. to keep the files in chronological order) and also allows to exclude files and directories using an exclude pattern which supports wildcards as well as [regular expression syntax](https://docs.python.org/2.7/library/re.html?highlight=regex#regular-expression-syntax).
 
 [Top](#)
 
