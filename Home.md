@@ -2,6 +2,7 @@
 
 **Table of contents**
 *   [Important notice](#important-notice)
+*   [Maintenance mode](#maintenance-mode)
 *   [Components](#components)
 *   [Useless facts](#useless-facts)
 
@@ -13,6 +14,14 @@
 > Please use this tool and all of its components with care to avoid **data damage** or **loss** as improper use (e.g. modifying files inside system directories) will **corrupt your system**!
 
 Before actually renaming files, it is **strongly recommended** to **simulate** every rename process first to check which files would have been renamed. As a matter of fact, there is **no** function to undo the changes done by any of the tools, so you should be aware of what you are doing. If not, do **not** use this tool.
+
+[Top](#)
+
+## Maintenance mode
+
+As of May 2026, *Nomen* has transitioned into maintenance mode, which indicates that no further features or enhancements will be introduced in the future.
+
+Despite this, the project **continues to be actively maintained**, with necessary **bugfixes**, **updates** and **compatibility upgrades** provided as needed.
 
 [Top](#)
 
