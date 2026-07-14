@@ -15,6 +15,8 @@
 
 Before actually renaming files, it is **strongly recommended** to **simulate** every rename process first to check which files would have been renamed. As a matter of fact, there is **no** function to undo the changes done by any of the tools, so you should be aware of what you are doing. If not, do **not** use this tool.
 
+All components, with the exception of the *Nomen Directory Name Space Modifier* (`nomen-dirspace`), provide the `--simulate` command-line argument for that purpose.
+
 [Top](#)
 
 ## Maintenance mode
